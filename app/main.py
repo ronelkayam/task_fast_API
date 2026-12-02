@@ -8,7 +8,7 @@ from app.database import Base, engine
 from app.deps import get_db
 from app.models import Task
 from app.mongo import task_logs_collection
-from schemas import TaskCreate, TaskUpdate, TaskResponse, TaskLogResponse
+from app.schemas import TaskCreate, TaskUpdate, TaskResponse, TaskLogResponse
 
 app = FastAPI(title="Task manager API")
 
