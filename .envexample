@@ -1,0 +1,11 @@
+
+
+# SQL Server Configuration
+SQL_DB_NAME=
+SQL_HOST=
+SQL_DRIVER=
+
+
+# Mongo Configuration
+MONGO_URI=
+MONGO_DB_NAME=
